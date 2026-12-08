@@ -1,6 +1,6 @@
 ## Impulse. Response. Fluid. Imperfect. Patterned. Chaotic.
 
-I build software in whatever form it needs to be. Web, mobile, backend, infrastructure.
+I build software. Web, mobile, backend, infrastructure.
 
 Full-stack developer building [MonoSpace](https://monospace.co.za).
 
